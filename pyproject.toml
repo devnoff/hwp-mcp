@@ -1,0 +1,26 @@
+[project]
+name = "hwp-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Robinson Park", email = "devnoff@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.2",
+    "pydantic>=2",
+    "python-hwpx>=2.9",
+]
+
+[project.scripts]
+hwp-mcp = "hwp_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
